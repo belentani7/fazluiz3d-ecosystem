@@ -83,9 +83,9 @@ verde.
 
 | Campo | Valor |
 |---|---|
-| Autor | Belentani / NOIACORE |
-| Época de desarrollo | 2026 |
-| Contacto | [belentani7studio@proton.me](mailto:belentani7studio@proton.me) |
+| Autor | Pedro Marcos Santos Belentani (`BELENTANI` / `NOIACORE`) |
+| Época de desarrollo | 2026 (Ingeniería de Producto Independiente) |
+| Contacto | [belentani7studio@proton.com](mailto:belentani7studio@proton.com) |
 | Código | https://github.com/belentani7/fazluiz3d-ecosystem |
 | Demo desplegada | https://belentani7.github.io/fazluiz3d-ecosystem/ |
 
