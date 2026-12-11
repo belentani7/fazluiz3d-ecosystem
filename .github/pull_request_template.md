@@ -1,9 +1,18 @@
-## Qué cambia
+## Resumen
 
-<!-- Describe el cambio y por qué es necesario. -->
+## Tipo de cambio
 
-## Checklist
+- [ ] Corrección
+- [ ] Nueva funcionalidad
+- [ ] Documentación
+- [ ] Mantenimiento
+- [ ] Seguridad
 
-- [ ] El proyecto compila y los tests pasan
-- [ ] He actualizado la documentación si hacía falta
-- [ ] He añadido una entrada en CHANGELOG.md
+## Validación
+
+- [ ] Ejecuté las comprobaciones disponibles.
+- [ ] Añadí o actualicé pruebas cuando corresponde.
+- [ ] No incluí secretos ni archivos generados.
+
+## Riesgos y notas de despliegue
+
