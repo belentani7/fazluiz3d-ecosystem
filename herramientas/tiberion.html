@@ -280,7 +280,7 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
               <div class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center"><i data-lucide="handshake" class="w-5 h-5 text-amber-400"></i></div>
               <span class="text-xs text-green-400 font-medium">+8%</span>
             </div>
-            <div id="kpi-deals" class="text-2xl font-semibold tracking-tight">0â‚¬</div>
+            <div id="kpi-deals" class="text-2xl font-semibold tracking-tight">0€</div>
             <div class="text-xs text-gray-500 mt-1">Pipeline valor</div>
           </div>
           <div class="glass-card rounded-2xl p-5">
@@ -419,7 +419,7 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
               <option value="hot">🔥 Hot Leads (≥80)</option>
               <option value="noweb">🚫 Sin web</option>
               <option value="badweb">⚠️ Web mala (&lt;50)</option>
-              <option value="goodweb">âœ… Web buena (â‰¥70)</option>
+              <option value="goodweb">✅ Web buena (≥70)</option>
             </select>
           </div>
           <div class="flex items-center gap-2">
@@ -535,7 +535,7 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
                   <span class="api-dot ok" id="dot-pagespeed"></span>
                   <div>
                     <div class="text-xs font-medium">Google PageSpeed</div>
-                    <div class="text-[10px] text-gray-500">âœ… Gratis (sin key limitada)</div>
+                    <div class="text-[10px] text-gray-500">✅ Gratis (sin key limitada)</div>
                   </div>
                 </div>
                 <span class="text-[10px] text-accent">Activa por defecto</span>
@@ -600,7 +600,7 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
   </div>
   <div id="cli-output">
     <pre class="text-accent mb-4">
-â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—â–ˆâ–ˆâ•—â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•— â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—  â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•— â–ˆâ–ˆâ–ˆâ•—   â–ˆâ–ˆâ•—
+████████╗██╗██████╗ ███████╗███████╗██████╗  ██████╗ ███╗   ██╗
 ╚══██╔══╝██║██╔══██╗██╔════╝██╔════╝██╔══██╗██╔═══██╗████╗  ██║
    ██║   ██║██████╔╝█████╗  ███████╗██████╔╝██║   ██║██╔██╗ ██║
    ██║   ██║██╔══██╗██╔══╝  ╚════██║██╔═══╝ ██║   ██║██║╚██╗██║
@@ -647,8 +647,8 @@ const DEAL_STAGES = [
   { id: 'contactado', label: 'Contactado', cls: 'status-contactado' },
   { id: 'propuesta', label: 'Propuesta', cls: 'status-propuesta' },
   { id: 'negociacion', label: 'Negociación', cls: 'status-negociacion' },
-  { id: 'cerrado-g', label: 'Cerrado âœ“', cls: 'status-cerrado-g' },
-  { id: 'cerrado-p', label: 'Cerrado âœ—', cls: 'status-cerrado-p' }
+  { id: 'cerrado-g', label: 'Cerrado ✓', cls: 'status-cerrado-g' },
+  { id: 'cerrado-p', label: 'Cerrado ✗', cls: 'status-cerrado-p' }
 ];
 
 // ==================== PERSISTENCE ====================
@@ -699,7 +699,7 @@ function seedData() {
 // ==================== UTILS ====================
 function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
 function fmt(n) { return new Intl.NumberFormat('es-ES').format(n); }
-function fmtEur(n) { return fmt(n) + 'â‚¬'; }
+function fmtEur(n) { return fmt(n) + '€'; }
 function timeAgo(ts) {
   const d = Date.now() - ts;
   if (d < 60000) return 'ahora';
@@ -840,7 +840,7 @@ function taskCard(t) {
     <div class="task-card glass-card rounded-xl p-4" onclick="openTaskDetail('${t.id}')">
       <div class="flex items-center justify-between mb-2">
         <span class="badge ${prCls}">${t.priority}</span>
-        ${overdue ? '<span class="text-[10px] text-red-400 font-medium">âš  Vencida</span>' : ''}
+        ${overdue ? '<span class="text-[10px] text-red-400 font-medium">⚠ Vencida</span>' : ''}
       </div>
       <h4 class="text-sm font-medium mb-2 leading-snug">${escapeHtml(t.title)}</h4>
       <div class="flex items-center justify-between">
@@ -1067,7 +1067,7 @@ function openDealModal() {
     <form onsubmit="createDeal(event)" class="space-y-4">
       <div><label class="text-xs text-gray-500 mb-1 block">Título *</label><input name="title" required class="w-full h-10 px-3 rounded-lg bg-white/5 border border-white/8 text-sm" placeholder="Nombre del negocio"></div>
       <div class="grid grid-cols-2 gap-3">
-        <div><label class="text-xs text-gray-500 mb-1 block">Valor (â‚¬) *</label><input name="value" type="number" required class="w-full h-10 px-3 rounded-lg bg-white/5 border border-white/8 text-sm" placeholder="1200"></div>
+        <div><label class="text-xs text-gray-500 mb-1 block">Valor (€) *</label><input name="value" type="number" required class="w-full h-10 px-3 rounded-lg bg-white/5 border border-white/8 text-sm" placeholder="1200"></div>
         <div><label class="text-xs text-gray-500 mb-1 block">Etapa</label><select name="stage" class="w-full h-10 px-3 rounded-lg bg-white/5 border border-white/8 text-sm">${DEAL_STAGES.filter(s=>!s.id.startsWith('cerrado')).map(s=>`<option value="${s.id}">${s.label}</option>`).join('')}</select></div>
       </div>
       <div><label class="text-xs text-gray-500 mb-1 block">Contacto asociado</label><select name="contactId" class="w-full h-10 px-3 rounded-lg bg-white/5 border border-white/8 text-sm"><option value="">Sin contacto</option>${contactOptions}</select></div>
@@ -1602,7 +1602,7 @@ Primera linea "ASUNTO: ..." y luego el cuerpo. Personaliza con los problemas rea
       const txt = d.choices?.[0]?.message?.content;
       if (txt) {
         preview.textContent = txt.trim();
-        status.textContent = 'âœ… Generado con IA (OpenRouter)';
+        status.textContent = '✅ Generado con IA (OpenRouter)';
         STATE.activity.unshift({ text:`Email IA generado para ${l.name}`, time:Date.now(), icon:'sparkles', color:'text-accent' });
         save();
         return;
@@ -1638,10 +1638,10 @@ Esto significa que cada día estáis perdiendo clientes que como yo os buscan en
 
 En ${sender} ayudamos a negocios como el vuestro a:
 ✅ Crear una web profesional en 7 días
-âœ… Aparecer los primeros en Google Maps
-âœ… Automatizar reservas/pedidos con WhatsApp Business API
-âœ… Implementar agentes IA que atienden 24/7
-âœ… Piezas personalizadas impresas en 3D para vuestro local
+✅ Aparecer los primeros en Google Maps
+✅ Automatizar reservas/pedidos con WhatsApp Business API
+✅ Implementar agentes IA que atienden 24/7
+✅ Piezas personalizadas impresas en 3D para vuestro local
 
 He preparado un análisis gratuito de cómo podríais multiplicar x3 vuestras consultas en 30 días.
 
@@ -1665,7 +1665,7 @@ En ${sender} tenemos un plan específico:
 ✅ Rediseño web responsive y rápido
 ✅ Optimización SEO local
 ✅ Integración con WhatsApp Business
-âœ… Agente IA para responder 24/7
+✅ Agente IA para responder 24/7
 ✅ Soluciones de impresión 3D personalizadas
 
 ¿Os envío un presupuesto sin compromiso?`;
@@ -1679,10 +1679,10 @@ He detectado algunas oportunidades:
 ${(wa.issues || []).map(i => '• ' + i).join('\n') || '• Velocidad mejorable\n• Falta de automatizaciones\n• Sin integración con WhatsApp'}
 
 Con pequeños cambios podríais multiplicar vuestras conversiones:
-âœ… Automatizar respuestas por WhatsApp
-âœ… Agente IA para captar leads 24/7
-âœ… Sistema de reservas online
-âœ… Piezas 3D personalizadas para vuestro negocio
+✅ Automatizar respuestas por WhatsApp
+✅ Agente IA para captar leads 24/7
+✅ Sistema de reservas online
+✅ Piezas 3D personalizadas para vuestro negocio
 
 ¿Hablamos 15 minutos?`;
     } else {
@@ -1699,10 +1699,10 @@ Pero he notado que aún no estáis aprovechando todo el potencial de la automati
 ❌ No integráis WhatsApp Business API
 
 En ${sender} ayudamos a negocios como el vuestro a:
-âœ… Implementar agentes IA que atienden y venden 24/7
-âœ… Automatizar follow-ups y recuperaciones
+✅ Implementar agentes IA que atienden y venden 24/7
+✅ Automatizar follow-ups y recuperaciones
 ✅ Diseñar e imprimir piezas 3D únicas para vuestro local
-âœ… Integrar WhatsApp Business API
+✅ Integrar WhatsApp Business API
 
 ¿Os interesa ver una demo de 15 minutos?`;
     }
@@ -1748,7 +1748,7 @@ function saveApis() {
   loadApisUI();
   STATE.activity.unshift({ text: 'APIs actualizadas', time: Date.now(), icon: 'key', color: 'text-accent' });
   save();
-  showToast('âœ… APIs guardadas. Sistema listo para cazar.', 'success');
+  showToast('✅ APIs guardadas. Sistema listo para cazar.', 'success');
 }
 
 // ==================== DOCTOR FIX ====================
@@ -1763,7 +1763,7 @@ async function runDoctorFix(description) {
     { msg: '🔍 Escaneando selectores CSS...', pct: 20 },
     { msg: '🧠 Analizando anomalías con IA...', pct: 45 },
     { msg: '🩹 Aplicando parches auto-reparables...', pct: 70 },
-    { msg: 'âœ… Verificando 500 criterios Aegis...', pct: 90 },
+    { msg: '✅ Verificando 500 criterios Aegis...', pct: 90 },
     { msg: '🎉 Sistema operativo. Vibe de Garota de Ipanema activada.', pct: 100 }
   ];
   

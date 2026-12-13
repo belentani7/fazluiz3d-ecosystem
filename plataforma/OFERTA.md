@@ -12,8 +12,8 @@ fazluiz3d-ecosystem como producto comercial con soporte opcional, despliegue ges
 | Plan | Precio | Incluye |
 |------|--------|---------|
 | Base | Gratis | Código abierto, uso gratuito |
-| Soporte | 89 â‚¬/mes | Asistencia prioritaria, SLA |
-| Gestionado | 149 â‚¬/mes | Despliegue y mantenimiento |
+| Soporte | 89 €/mes | Asistencia prioritaria, SLA |
+| Gestionado | 149 €/mes | Despliegue y mantenimiento |
 | Consultoría | 89 €/hora | Integración y personalización |
 
 ## Promesa del producto
