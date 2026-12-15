@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AGENTS.md — Plantilla Unificada BELENTANI/NOIACORE
 
 ## ¿Qué es este repositorio
@@ -115,3 +116,22 @@ MIT (código del ecosistema © Pedro Marcos Santos Belentani).
 ---
 
 *Plantilla generada por NOIACORE forge. Personalizar _TEMPLATES, Proyecto BELENTANI: _TEMPLATES, config, _TEMPLATES antes de usar.*
+=======
+﻿# AGENTS.md - fazluiz3d-ecosystem
+
+## Stack
+- package.json: False
+- Python: False
+- Docker: 
+
+## Comandos
+
+## Reglas
+- Ver .claude/rules/ para reglas por ruta
+- Consultar memoria del proyecto antes de actuar
+- Ejecutar /impeccable audit si hay frontend
+
+## Memoria del Proyecto
+- Incidentes: .agents/memory/incidents.md
+- Patrones: .agents/patterns/
+>>>>>>> origin/main

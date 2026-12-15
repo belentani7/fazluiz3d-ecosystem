@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 import json
+<<<<<<< HEAD
 import os
+=======
+>>>>>>> origin/main
 from pathlib import Path
 
 PROJECT_DIR = str(Path(__file__).resolve().parents[1])

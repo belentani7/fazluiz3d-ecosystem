@@ -28,4 +28,8 @@
 # HTML estático, cero build: copiar archivos al servidor
 # Crear AGENTS.md con reglas del ecosistema belentani7
 # Crear tests básicos (validación HTML, enlaces rotos)
+<<<<<<< HEAD
 gitleaks detect --source .
+=======
+gitleaks detect --source .
+>>>>>>> origin/main

@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 import hashlib
+<<<<<<< HEAD
 import json
 import os
 from datetime import UTC, datetime
+=======
+from datetime import datetime, timezone
+>>>>>>> origin/main
 from pathlib import Path
 
 PROJECT_DIR = str(Path(__file__).resolve().parents[1])
@@ -29,7 +33,11 @@ def run_local_automation():
             
     # 2. Generar manifiesto de integridad
     manifest = {
+<<<<<<< HEAD
         "timestamp": datetime.now(UTC).isoformat(),
+=======
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+>>>>>>> origin/main
         "author": "Belentani",
         "status": "OK" if not missing else "MISSING_FILES",
         "missing_files": missing,

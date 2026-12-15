@@ -83,15 +83,22 @@ verde.
 
 | Campo | Valor |
 |---|---|
+<<<<<<< HEAD
 | Autor | Pedro Marcos Santos Belentani (`BELENTANI` / `NOIACORE`) |
 | Época de desarrollo | 2026 (Ingeniería de Producto Independiente) |
 | Contacto | [belentani7studio@proton.com](mailto:belentani7studio@proton.com) |
+=======
+| Autor | Belentani / NOIACORE |
+| Época de desarrollo | 2026 |
+| Contacto | [belentani7studio@proton.me](mailto:belentani7studio@proton.me) |
+>>>>>>> origin/main
 | Código | https://github.com/belentani7/fazluiz3d-ecosystem |
 | Demo desplegada | https://belentani7.github.io/fazluiz3d-ecosystem/ |
 
 Quality baseline: CI + Dependabot + CodeQL + reglas de agentes por [premium-factory](https://github.com/belentani7/premium-factory-api).
 
 
+<<<<<<< HEAD
 ## Producto
 Véase `plataforma/OFERTA.md`, `plataforma/precios.json`, `plataforma/ONEPAGER.md`.
 
@@ -113,3 +120,24 @@ cd backend && npm install && npm run build
 - **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
 - **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
 - **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.
+=======
+## Uso
+
+Instala dependencias y ejecuta el proyecto:
+
+```powershell
+# Dependencias
+npm install
+
+# Desarrollo
+npm run dev
+
+# Pruebas
+npm test
+
+# Construcción de producción
+npm run build
+```
+
+Consulta `package.json` para la lista completa de scripts disponibles.
+>>>>>>> origin/main

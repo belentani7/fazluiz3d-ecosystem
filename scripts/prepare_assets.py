@@ -1,10 +1,14 @@
 import json
 import os
+<<<<<<< HEAD
 import shutil
 from pathlib import Path
 
 from PIL import Image, ImageOps
 
+=======
+
+>>>>>>> origin/main
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = Path(os.environ.get('FAZLUIZ3D_ASSET_SOURCE', PROJECT / 'assets/img/originals'))
 ORIGINALS = PROJECT / 'assets/img/originals'

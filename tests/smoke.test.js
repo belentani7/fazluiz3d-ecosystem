@@ -27,6 +27,7 @@ test("archivos de presencia existen", () => {
   }
 });
 
+<<<<<<< HEAD
 test("paquetes Node declarados son JSON válido", () => {
   for (const rel of ["web-react/package.json", "backend/package.json"]) {
     const pkg = JSON.parse(read(rel));
@@ -81,4 +82,10 @@ test("index.html tiene lang, viewport y título", () => {
 test("scripts de smoke son ejecutables por node --test", () => {
   // Este propio archivo es la prueba: si llega aquí, node --test funciona.
   assert.ok(true);
+=======
+test("paquetes Node declarados parseables", () => {
+  for (const relativePath of ["web-react/package.json", "backend/package.json"]) {
+    JSON.parse(fs.readFileSync(path.join(ROOT, relativePath), "utf8"));
+  }
+>>>>>>> origin/main
 });
