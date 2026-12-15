@@ -1,90 +1,136 @@
-# Generated OS metadata, Python bytecode, and HTML reports
-._*
-__MACOSX/
-Desktop.ini
-playwright-report/
+# .gitignore — Estándar BELENTANI/NOIACORE
+# Copiar a la raíz de cada repositorio
 
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Editors
-.vscode/*
-!.vscode/extensions.json
-.idea/
-*.swp
-
-# Env / secrets
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
 .env
+.env.local
 .env.*
-!.env.example
 *.pem
-
-# Node
-node_modules/
-dist/
-build/
-.next/
-coverage/
-*.log
-
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.pytest_cache/
-.ruff_cache/
-
-# Misc
-tmp/
-*.tmp
-# curacion 2026-11-01
-legacy/
-_stems/
-*.pyc
-
-# metadatos de desarrollo: locales, no versionados
-.cursor/
-.vscode/
-.aider*
-BIO.md
-REPO.md
-CODE_OF_CONDUCT.md
-CONTRIBUTING.md
-__pycache__/
-*.pyc
-node_modules/
-dist/
-.next/
-# --- higiene universal ---
-node_modules/
-dist/
-build/
-.next/
-out/
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
-.env.*
-*.log
-.DS_Store
-Thumbs.db
-coverage/
-htmlcov/
+*.key
+id_rsa*
+secrets/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.turbo/
-.cursor/
+.pyright_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+uv.lock  # NO ignorar - commitear
+
+# ── Node.js ─────────────────────────────────────────────────────────────
+node_modules/
+dist/
+build/
+.next/
+.env
+.env.local
+.env.*
+pnpm-lock.yaml  # NO ignorar - commitear
+yarn.lock  # NO ignorar - commitear
+package-lock.json  # NO ignorar - commitear
+*.log
+npm-debug.log*
+.vercel
+.netlify
+.turbo
+
+# ── IDE / Editor ────────────────────────────────────────────────────────
+.idea/
 .vscode/
-.aider*
-BIO.md
-REPO.md
-CODE_OF_CONDUCT.md
-CONTRIBUTING.md
-*.bak*
-*.bak-*
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── OS ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Secrets (gitleaks los detecta, pero ignorar por seguridad) ──────────
+*.pem
+*.key
+id_rsa*
+*.env*
+secrets/
+*.crt
+*.p12
+*.pfx
+*.jks
+
+# ── Data / Big Data ─────────────────────────────────────────────────────
+*.parquet
+*.arrow
+*.feather
+*.lance/
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+*.wal
+*.shm
+data/
+*.tar.zst
+*.tar.gz
+*.tar.xz
+webdataset/
+bronze/
+silver/
+gold/
+
+# ── Logs ────────────────────────────────────────────────────────────────
+*.log
+logs/
+*.out
+*.err
+
+# ── Cache ───────────────────────────────────────────────────────────────
+.cache/
+*.cache
+.eslintcache
+.stylelintcache
+.tsbuildinfo
+
+# ── Testing ─────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+visual-tests/
+
+# ── Build Output ────────────────────────────────────────────────────────
+dist/
+build/
+*.min.js
+*.min.css
+*.map
+
+# ── Vendor / Offline-first ──────────────────────────────────────────────
+vendor/
+public/assets/
+public/vendor/
+
+# ── Misc ────────────────────────────────────────────────────────────────
+*.bak
+*.backup
+*.tmp
+*.temp
+*.orig
+*.rej

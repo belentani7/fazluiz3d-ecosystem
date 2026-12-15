@@ -33,3 +33,9 @@ La documentación legal y cooperativa debe revisarse con la cooperativa y con un
 ## Firma
 
 El código propio de la fusión está atribuido a **Belentani · 2026**. Las dependencias locales conservan sus licencias originales. La dedicatoria personal de Thiago se conserva en `docs/personal/DEDICATORIA-para-Thiago.txt` sin modificaciones.
+
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.

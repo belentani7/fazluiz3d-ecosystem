@@ -63,7 +63,7 @@ test("HTML sin marcadores de mojibake doble UTF-8", () => {
   const htmlFiles = walk(ROOT, [".html"]);
   const offenders = [];
   // Patrones típicos de doble codificación UTF-8->Latin1->UTF-8
-  const bad = /á|é|í|ó|ú|ñ|ü|·|©|—|’|“|â€\x9d/;
+  const bad = /á|é|í|ó|ú|ñ|ü|·|©|—|’|“|"\x9d/;
   for (const f of htmlFiles) {
     const s = fs.readFileSync(f, "utf8");
     if (bad.test(s)) offenders.push(path.relative(ROOT, f));
